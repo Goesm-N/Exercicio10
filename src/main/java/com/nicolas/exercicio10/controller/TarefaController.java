@@ -1,7 +1,7 @@
 package com.nicolas.exercicio10.controller;
 
 
-import com.nicolas.exercicio10.models.Tarefa;
+import com.nicolas.exercicio10.entity.Tarefa;
 import com.nicolas.exercicio10.service.TarefaService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.*;

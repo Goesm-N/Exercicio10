@@ -1,4 +1,4 @@
-package com.nicolas.exercicio10.models;
+package com.nicolas.exercicio10.entity;
 
 import jakarta.persistence.*;
 import java.time.LocalDate;

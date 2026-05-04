@@ -1,6 +1,6 @@
 package com.nicolas.exercicio10.service;
 
-import com.nicolas.exercicio10.models.Tarefa;
+import com.nicolas.exercicio10.entity.Tarefa;
 import com.nicolas.exercicio10.repository.TarefaRepository;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
